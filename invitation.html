@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Drishya & Sujith — Wedding Invite</title>
+  <link rel="stylesheet" href="invitation.css" />
+  <meta name="description" content="Wedding invitation website for Drishya & Sujith" />
+</head>
+<body>
+  <div class="loading" id="pageLoader" aria-hidden="true">
+    <img src="dsLogo.png" alt="DS" class="loading-logo"/>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#home" aria-label="Home"><img src="topLogo.png" alt="Drishya & Sujith" class="brand-logo"/></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <div id="navLinks" class="nav-links">
+        <a href="#story">Our Story</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+    </nav>
+    <div id="home" class="hero">
+      <!-- hero image removed -->
+      <div class="hero-content">
+        <h1 class="title">Welcome to Drishya &amp; Sujith's Marriage</h1>
+        <p class="subtitle">With blessings, we invite you to our celebration</p>
+        <button class="invite-btn" aria-haspopup="dialog" aria-controls="invitationModal">View Invitation</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Story -->
+    <section id="story" class="section section-card">
+      <h2 class="section-title">Our Story</h2>
+      <div class="story-grid">
+        <!-- Removed avatar-pair wrappers -->
+        <article class="story-card story-compact">
+          <img class="story-avatar" src="dicha.jpeg" alt="Drishya" />\
+        </article>
+        <article class="story-card story-info bride">
+          <h3>Bride</h3>
+          <p class="brief">Dicha — our swantham FM radio in human form. She is bubbly and a soul full of life. She is high on creativity and love for all things pretty.</p>
+        </article>
+        <article class="story-card story-info groom">
+          <h3>Groom</h3>
+          <p class="brief">Sujith — joyful, curious, and a true car enthusiast.</p>
+        </article>
+        <article class="story-card story-compact">
+          <img class="story-avatar" src="sujith.jpeg" alt="Sujith" />
+        </article>  
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section id="events" class="section section-cream">
+      <h2 class="section-title">Events</h2>
+
+      <div class="events-grid">
+        <!-- Column 1 -->
+        <article class="event-card mehendi">
+          <img class="event-icon" src="mehendi.png" alt="Henna cone & leafy swirls" />
+          <h3>Mehendi</h3>
+          <p class="event-line"><strong>Date:</strong> <span>23.01.2026</span></p>
+          <p class="event-note">“Let the colors swirl, laughter twirl, and hearts glow in green — it’s mehendi time!”</p>
+        </article>
+
+        <!-- Column 2 -->
+        <article class="event-card">
+          <img class="event-icon" src="temple.jpg" alt="Soft lamp with music notes" />
+          <h3>Temple</h3>
+          <p class="event-line"><strong>Date:</strong> <span>24.01.2026</span></p>
+          <p class="event-note">“With folded hands and joyful hearts, we seek blessings for a forever.”</p>
+        </article>
+
+        <!-- Column 3 -->
+        <article class="event-card">
+          <img class="event-icon" src="party.jpg" alt="Flower trail and temple icon" />
+          <h3>Sangeet</h3>
+          <p class="event-line"><strong>Date:</strong> <span>24.01.2026</span></p>
+          <p class="event-note">“Dance, dazzle, and let the rhythm tell our love story under the stars!”</p>
+        </article>
+
+        <!-- Column 4 -->
+        <article class="event-card">
+          <img class="event-icon" src="wedding.jpg" alt="Jasmine garland and rings" />
+          <h3>Wedding</h3>
+          <p class="event-line"><strong>Date:</strong> <span>26.01.2026</span></p>
+          <p class="event-note">“Two souls, one promise — a journey of love begins as we tie the knot and feast a lot.”</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Live Video -->
+    <section class="section live-section">
+      <h2 class="section-title">Live Video</h2>
+      <div style="text-align:center; max-width:920px; margin:0 auto;">
+        <p class="subtitle">Join us online for the ceremony — livestream will appear here when active.</p>
+        <div class="video-embed" aria-hidden="false">
+          <iframe src="https://www.youtube.com/embed/a3UNpjnYquI?rel=0" title="Live stream" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <a class="btn btn-gold" href="https://www.youtube.com/watch?v=a3UNpjnYquI&list=RDa3UNpjnYquI&start_radio=1" id="liveLink" target="_blank" rel="noopener">Watch Live on YouTube</a>
+      </div>
+    </section>
+    <!-- Gallery -->
+    <section id="gallery" class="section section-card">
+      <h2 class="section-title">Gallery</h2>
+      <div class="gallery-grid">
+        <!-- Event-based placeholders -->
+        <div class="ph">
+          <div class="ph-caption">
+            <h3>Mehendi</h3>
+            <p>Henna motifs, jasmine garlands & candid smiles</p>
+          </div>
+        </div>
+        <div class="ph">
+          <div class="ph-caption">
+            <h3>Sangeet</h3>
+            <p>Music, dance performances & lamp-glow moments</p>
+          </div>
+        </div>
+        <div class="ph">
+          <div class="ph-caption">
+            <h3>Wedding</h3>
+            <p>Ceremony rituals, flower trails & joyful blessings</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Fade out loader when page is ready or after small timeout
+    (function(){
+      const loader = document.getElementById('pageLoader');
+      function hide(){ if(!loader) return; loader.classList.add('fade-out'); }
+      window.addEventListener('load', () => { setTimeout(hide, 1000); });
+      // fallback in case 'load' doesn't fire quickly
+      setTimeout(hide, 1200);
+    })();
+   </script>
+
+  <!-- Invitation modal -->
+  <div id="invitationModal" class="invitation-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="invitation-modal-panel">
+      <button class="invitation-close" aria-label="Close invitation">✕</button>
+      <img src="Invitation.png" alt="Wedding Invitation" class="invitation-card"/>
+    </div>
+  </div>
+
+   <!-- Tiny, accessible nav toggle without external JS -->
+   <script>
+    // Safe nav toggle, image fallbacks, and invitation modal
+    (function () {
+      // Nav toggle
+      const btn = document.querySelector('.nav-toggle');
+      const links = document.getElementById('navLinks');
+      if (btn && links) {
+        btn.addEventListener('click', () => {
+          const open = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!open));
+          links.classList.toggle('open');
+        });
+      }
+
+      // Image fallbacks for event icons
+      const placeholders = document.querySelectorAll('.event-card img.event-icon, .events-grid img.event-icon');
+      placeholders.forEach(img => {
+        if (!img.complete || img.naturalWidth === 0) {
+          img.dispatchEvent(new Event('error'));
+        }
+        img.addEventListener('error', () => {
+          img.style.display = 'none';
+          const fallback = document.createElement('div');
+          fallback.className = 'event-icon-fallback';
+          fallback.textContent = (img.alt || '').split(' ')[0] || '•';
+          img.parentNode.insertBefore(fallback, img.nextSibling);
+        });
+      });
+
+      // Invitation modal logic
+      const openBtn = document.querySelector('.invite-btn');
+      const modal = document.getElementById('invitationModal');
+      const closeBtn = modal && modal.querySelector('.invitation-close');
+
+      function openModal() {
+        if (!modal) return;
+        modal.setAttribute('aria-hidden', 'false');
+        modal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeModal() {
+        if (!modal) return;
+        modal.setAttribute('aria-hidden', 'true');
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      // close when clicking outside the panel
+      if (modal) modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+      // close with escape key
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeModal();
+      });
+    })();
+   </script>
+
+  <div class="bottom-banner" aria-hidden="true">Website by <img src="sp.png" alt="SP" class="logo-sp"/></div>
+  </body>
+</html>
